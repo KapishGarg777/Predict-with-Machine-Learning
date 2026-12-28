@@ -85,6 +85,26 @@ Install the required dependencies:
 pip install -r requirements.txt
 ```
 
+## Running the Streamlit App
+
+To run the interactive web dashboard locally:
+
+```powershell
+streamlit run streamlit_app.py
+```
+
+### Deploying to Streamlit Community Cloud
+
+1. Push `streamlit_app.py`, `.streamlit/config.toml`, and the updated `requirements.txt` to GitHub (`KapishGarg777/Predict-with-Machine-Learning`, branch `main`).
+2. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
+3. Click **Create app** / **New app** and select:
+   - **Repository:** `KapishGarg777/Predict-with-Machine-Learning`
+   - **Branch:** `main`
+   - **Main file path:** `streamlit_app.py`
+4. Click **Deploy**.
+
+> **Note:** `requirements.txt` pins `scikit-learn==1.7.2` to match the version used to serialize `app/model.pkl` and `app/transformer.pkl`. Newer scikit-learn versions (1.8+/1.9+) fail to transform with a pickled `SimpleImputer` from 1.7.2.
+
 ## Running the API
 
 From the project root directory, run:
