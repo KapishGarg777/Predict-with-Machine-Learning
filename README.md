@@ -1,5 +1,7 @@
 # Customer Churn Prediction Deployment
 
+https://predict-with-machine-learning-ctxrte7kefw2uexcqxzfcm.streamlit.app/
+
 ## Project Overview
 
 This project deploys a Customer Churn Prediction machine learning model as a Flask REST API and provides a batch-scoring workflow.
